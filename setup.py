@@ -21,7 +21,7 @@ setup(
         "pandas>=2.0.0",
         "openpyxl>=3.1.0",
         "typing-extensions>=4.6.3",
-        "urllib3==2.0.7",
+        "urllib3==2.6.3",
         "sseclient-py>=1.7.2",
         "docker>=6.1.3",
         "beautifulsoup4>=4.12.2",
